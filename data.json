@@ -1,0 +1,4798 @@
+{
+  "version": 2,
+  "exportedAt": "2026-12-29T15:48:28.028Z",
+  "races": [
+    {
+      "id": "2026-12-27-santxibiri",
+      "date": "2026-12-27",
+      "name": "Santxibiri",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.44,
+      "elevationGainM": 61,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:18:20",
+      "pace": "03:22",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º Veterano A",
+      "notes": "Super buenas sensaciones.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-12-20-mm-gasteiz",
+      "date": "2026-12-20",
+      "name": "MM Gasteiz",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 19.82,
+      "elevationGainM": 56,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:12:41",
+      "pace": "03:40",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Reloj puesto pasado 1 km y algo. 1h17min32sg creo, mal día.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-11-21-azkoitia-10k",
+      "date": "2026-11-21",
+      "name": "Azkoitia Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 53,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:19",
+      "pace": "03:31",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Mucho que día, primer 5k intentando darle la vuelta y luego levantar el pie.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-10-31-carrera-10-1k",
+      "date": "2026-10-31",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.07,
+      "elevationGainM": 58,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:58",
+      "pace": "03:28",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º Soraluze / 1º vet +40",
+      "notes": "No estoy fuerte sobre todo mentalmente pero buen día.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-08-28-bilbao-hiri-krosa",
+      "date": "2026-08-28",
+      "name": "Bilbao Hiri Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.87,
+      "elevationGainM": 20,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:19:56",
+      "pace": "03:23",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "404w cuando mi CP era 383, toda la carrera solo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-07-31-carrera-4-8k",
+      "date": "2026-07-31",
+      "name": "Carrera 4,8K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 4.78,
+      "elevationGainM": 13,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:16:31",
+      "pace": "03:27",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Andoain con respeto del isquio, bastante constante en Watios.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-07-25-villabona-santiago-lasterketa",
+      "date": "2026-07-25",
+      "name": "Villabona Santiago Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.58,
+      "elevationGainM": 46,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:27:01",
+      "pace": "03:33",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "1 min peor que el año pasado, entrenamiento de calidad.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-04-12-sopelana-herri-lasterketa",
+      "date": "2026-04-12",
+      "name": "Sopelana Herri lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.54,
+      "elevationGainM": 40,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:26:26",
+      "pace": "03:30",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "6º gen / 3º 35-50",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-03-21-mm-azkoitia-azpeitia-2026",
+      "date": "2026-03-21",
+      "name": "MM Azkoitia Azpeitia 2026",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.2,
+      "elevationGainM": 79,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:15:45",
+      "pace": "03:34",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "La décima que hago. Buen calentón del 8 al 18.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-03-07-carrera-10-1k",
+      "date": "2026-03-07",
+      "name": "Carrera 10,1K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.11,
+      "elevationGainM": 46,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:07",
+      "pace": "03:28",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Ritmo controlado por Watios, viento.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-02-22-i-urola-maratoi-erdia",
+      "date": "2026-02-22",
+      "name": "I. Urola Maratoi Erdia",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.9,
+      "elevationGainM": 19,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:12:54",
+      "pace": "03:19",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Ritmo real 3.28min/km Plan S, entrando de lado a lado gozando.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2026-01-25-idiazabal-krosa",
+      "date": "2026-01-25",
+      "name": "IDIAZABAL KROSA",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.27,
+      "elevationGainM": 98,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:36:25",
+      "pace": "03:32",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-12-14-mm-gasteiz",
+      "date": "2025-12-14",
+      "name": "MM Gasteiz",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.2,
+      "elevationGainM": 74,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:17:01",
+      "pace": "03:37",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Z2 MM Gasteiz muerte cerebral, de FC sobrado.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-11-22-azkoitia",
+      "date": "2025-11-22",
+      "name": "Azkoitia Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 58,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:37:25",
+      "pace": "03:44",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Tiempo real 37.25, primeros 4.7kms a 3.22. La restante ayudando a Jokin para hacer su MMP",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-11-01-antxintxika",
+      "date": "2025-11-01",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 59,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:41",
+      "pace": "03:28",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "34.41 tiempo real, parada de medio min.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-09-27-ermua",
+      "date": "2025-09-27",
+      "name": "Ermua",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.07,
+      "elevationGainM": 96,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:35",
+      "pace": "03:26",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "Top 5 / Máster A 2º",
+      "notes": "Salida demasiado fuerte, levantando el pie.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-09-20-ondarrua-lekitxo",
+      "date": "2025-09-20",
+      "name": "Ondarrua -Lekitxo",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 16,
+      "elevationGainM": 206,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:56:47",
+      "pace": "03:33",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Ritmo real 3.33min/km.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-09-07-txomin-enea-krosa",
+      "date": "2025-09-07",
+      "name": "Txomin Enea Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.94,
+      "elevationGainM": 15,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:19:42",
+      "pace": "03:18",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "3º absoluto",
+      "notes": "Mentalmente muerto desde la segunda vuelta.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-08-09-astrabudua",
+      "date": "2025-08-09",
+      "name": "Astrabudua",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 3.87,
+      "elevationGainM": 48,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:12:44",
+      "pace": "03:17",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "6º",
+      "notes": "Sin piernas, bastante bien para la fatiga.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-07-25-villabona",
+      "date": "2025-07-25",
+      "name": "Villabona",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.77,
+      "elevationGainM": 46,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:25:54",
+      "pace": "03:20",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Ritmos exigentes, se hizo bola al final.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-07-13-zornotza-herri-lasterketa",
+      "date": "2025-07-13",
+      "name": "Zornotza herri lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 8.05,
+      "elevationGainM": 32,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:28:01",
+      "pace": "03:29",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "5º abs / 2º 35-55",
+      "notes": "Remontando desde fuera del top 10, al final me he quedado sin fuste para pillar a 3 y 4 y he levantado el pie.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-07-05-carrera-7-5k",
+      "date": "2025-07-05",
+      "name": "Carrera 7,5K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.48,
+      "elevationGainM": 51,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:26:47",
+      "pace": "03:35",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "8º",
+      "notes": "Recogiendo cadáveres y terminando muy fuerte. Desde el km 1 remontando, el calor ha destruido a mucha gente.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-06-28-ziordia-herri-krosa",
+      "date": "2025-06-28",
+      "name": "Ziordia herri krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.02,
+      "elevationGainM": 84,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:26:38",
+      "pace": "03:48",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Probando una vuelta, quitándome el miedo de los vértigos y muy bien, bastante fácil. Km 6 ya muy relax.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-04-27-galdakao-herri-krosa",
+      "date": "2025-04-27",
+      "name": "Galdakao Herri Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.26,
+      "elevationGainM": 58,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:25:45",
+      "pace": "03:33",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Empezando sin muchas ganas pero carrera a ritmo estable.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-04-13-sopelako-herri-lasterketa",
+      "date": "2025-04-13",
+      "name": "Sopelako herri lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.57,
+      "elevationGainM": 49,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:26:24",
+      "pace": "03:29",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-03-29-azkoitia-azpeitia",
+      "date": "2025-03-29",
+      "name": "Azkoitia Azpeitia",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.42,
+      "elevationGainM": 70,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:17:35",
+      "pace": "03:37",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Tiempo real 1h17min27sg. Toda la carrera solo y chupando viento, corriendo en z2.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-02-15-carrera-5-6k",
+      "date": "2025-02-15",
+      "name": "Carrera 5,6K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.59,
+      "elevationGainM": 34,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:19:18",
+      "pace": "03:27",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Sensaciones negativas, sin remontar.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2025-01-26-entrenamiento-calidad-eolo",
+      "date": "2025-01-26",
+      "name": "Entrenamiento de calidad con Eolo",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 12.2,
+      "elevationGainM": 82,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:46:06",
+      "pace": "03:47",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Día con mucho viento.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-12-15-mm-gasteiz",
+      "date": "2024-12-15",
+      "name": "MM Gasteiz",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.34,
+      "elevationGainM": 66,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:21:53",
+      "pace": "03:50",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Tiempo real 1h23min30sg. Parada en el 17, pulso demasiado alto.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-11-23-azkoitia-herri-lasterketa",
+      "date": "2024-11-23",
+      "name": "Azkoitia Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.02,
+      "elevationGainM": 60,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:26",
+      "pace": "03:26",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "3º veterano",
+      "notes": "7º hasta el km 7 y medio, luego petada.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-11-02-xviii-antxintxika-lasterketa",
+      "date": "2024-11-02",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.03,
+      "elevationGainM": 48,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:02",
+      "pace": "03:29",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Muerto desde el km 5.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-09-28-liebre-de-david",
+      "date": "2024-09-28",
+      "name": "Liebre de David",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 9.96,
+      "elevationGainM": 94,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:37:30",
+      "pace": "03:45",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Controlado 3 primeras vueltas para hacer la última con fundamento.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-09-21-ondarru-lekitxo",
+      "date": "2024-09-21",
+      "name": "Ondarru - Lekeitio",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 15.83,
+      "elevationGainM": 192,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:58:50",
+      "pace": "03:42",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": "Rain"
+      },
+      "ranking": "",
+      "notes": "Muy mal día, diluvio.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-07-06-markina-lasterketa",
+      "date": "2024-07-06",
+      "name": "Markina Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.48,
+      "elevationGainM": 58,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:27:16",
+      "pace": "03:38",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Parcial del 5 levantando el pie, cuestas a machete.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-06-15-5000m-euskadi-absoluto",
+      "date": "2024-06-15",
+      "name": "5000m Euskadi Absoluto",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "track",
+      "distanceKm": 5.07,
+      "elevationGainM": 5,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:17:02",
+      "pace": "03:21",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Arriesgado para 16:30 y petada final.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-05-12-5k-en-pista",
+      "date": "2024-05-12",
+      "name": "5000m Campeonato Euskadi M35 - Debut",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "track",
+      "distanceKm": 5.09,
+      "elevationGainM": 7,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:17:05",
+      "pace": "03:21",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "3º máster 35 Euskadi",
+      "notes": "Se atragantaron las vueltas 9 y 10.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-04-07-mm-sub-1h24",
+      "date": "2024-04-07",
+      "name": "MM Sub 1h24",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.42,
+      "elevationGainM": 63,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:23:56",
+      "pace": "03:55",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Ritmo cómodo, sin beber ni geles.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-03-23-liebre-oficial-mm",
+      "date": "2024-03-23",
+      "name": "Liebre oficial MM",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.34,
+      "elevationGainM": 75,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:19:39",
+      "pace": "03:43",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Debut como liebre oficial, objetivo cumplido.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-03-03-carrera-10-2k",
+      "date": "2024-03-03",
+      "name": "Carrera 10,2K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.22,
+      "elevationGainM": 22,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:36:13",
+      "pace": "03:32",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Desconectado desde el 5k, terminar.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2024-02-24-carrera-5-5k",
+      "date": "2024-02-24",
+      "name": "Carrera 5,5K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.46,
+      "elevationGainM": 34,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:18:47",
+      "pace": "03:26",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Sin hacer nada fuerte, bien.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-12-17-mm-gasteiz",
+      "date": "2023-12-17",
+      "name": "MM Gasteiz",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.3,
+      "elevationGainM": 72,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:19:37",
+      "pace": "03:44",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Estómago k.o. por frío y sin comer.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-11-25-azkoitia-herri-lasterketa",
+      "date": "2023-11-25",
+      "name": "Azkoitia Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:17",
+      "pace": "03:25",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Hasta el 4 justo, luego mejorando.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-10-28-mutriku",
+      "date": "2023-10-28",
+      "name": "Mutriku",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:36:04",
+      "pace": "03:36",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Malas sensaciones, sin arriesgar.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-10-12-liebre-de-camilo",
+      "date": "2023-10-12",
+      "name": "Liebre de Camilo",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 8.02,
+      "elevationGainM": 37,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:30:14",
+      "pace": "03:46",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Ayudando a Camilo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-09-30-memorial-jose-merino",
+      "date": "2023-09-30",
+      "name": "Memorial José Merino 10km",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:27",
+      "pace": "03:32",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "5º",
+      "notes": "Mucho calor, recuperando puestos.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-09-24-josetxu-imaz-memorial",
+      "date": "2023-09-24",
+      "name": "Josetxu Imaz Memorial 10k",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:04",
+      "pace": "03:30",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Sin reloj por sensaciones, cabeza pidiendo parar.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-07-16-zornotza",
+      "date": "2023-07-16",
+      "name": "Zornotza",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.94,
+      "elevationGainM": 29,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:27:58",
+      "pace": "03:31",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "6º gen / 3º 35-55",
+      "notes": "2º gran parte, petada muscular final.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-07-08-markina",
+      "date": "2023-07-08",
+      "name": "Markina",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.49,
+      "elevationGainM": 51,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:27:34",
+      "pace": "03:40",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Muy buenas sensaciones, ritmo cómodo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-06-17-urrestilla-krosa",
+      "date": "2023-06-17",
+      "name": "Urrestilla krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 8.81,
+      "elevationGainM": 76,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:32:58",
+      "pace": "03:44",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Sin sensaciones, último 500 espabilado.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-05-14-carrera-8-3k",
+      "date": "2023-05-14",
+      "name": "Carrera 8,3K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 8.3,
+      "elevationGainM": 59,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:30:22",
+      "pace": "03:39",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Pulso y ritmo planeado.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-03-25-liebre-mm",
+      "date": "2023-03-25",
+      "name": "Liebre MM",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.27,
+      "elevationGainM": 79,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:20:09",
+      "pace": "03:46",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Hasta el 14 con liebre, luego soltando.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-03-05-mm-basauri",
+      "date": "2023-03-05",
+      "name": "MM Basauri",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.17,
+      "elevationGainM": 125,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:20:59",
+      "pace": "03:49",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Objetivo cumplido, pulso en z2.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2023-02-25-carrera-10-2k",
+      "date": "2023-02-25",
+      "name": "Carrera 10,2K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.19,
+      "elevationGainM": 47,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:37:23",
+      "pace": "03:40",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Hasta km 4 bien, luego bajón.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2022-12-18-mm-gasteiz",
+      "date": "2022-12-18",
+      "name": "MM Gasteiz",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.39,
+      "elevationGainM": 67,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:23:24",
+      "pace": "03:53",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Liebre extra oficial sub 1h24.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2022-11-26-azkoitia-herri-lasterketa",
+      "date": "2022-11-26",
+      "name": "Azkoitia Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:30",
+      "pace": "03:33",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Progresando, bien de caja.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2022-11-05-antxintxika",
+      "date": "2022-11-05",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 9.6,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:28",
+      "pace": "03:35",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "De caja sobrado.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2022-10-16-carrera-15-2k",
+      "date": "2022-10-16",
+      "name": "Carrera 15,2K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 15.18,
+      "elevationGainM": 39,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:57:30",
+      "pace": "03:47",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Malas sensaciones, ayudando últimos 4kms.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2022-09-24-carrera-10-1k",
+      "date": "2022-09-24",
+      "name": "Carrera 10,1K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.07,
+      "elevationGainM": 87,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:36:56",
+      "pace": "03:40",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Toda la carrera solo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2022-08-28-lezama",
+      "date": "2022-08-28",
+      "name": "Lezama",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 24.2,
+      "elevationGainM": 1047,
+      "finished": true,
+      "dnfReason": "",
+      "time": "02:20:20",
+      "pace": "48",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Bastante relax, casi 7 min parado.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-12-31-zegama-san-silvestre",
+      "date": "2019-12-31",
+      "name": "Zegama San Silvestre",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.3,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:17:28",
+      "pace": "03:17",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "8º",
+      "notes": "Último km y medio de paseo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-12-08-portugalete-gabon-krosa-10k",
+      "date": "2019-12-08",
+      "name": "Portugalete Gabon Krosa 10k",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 1,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:07",
+      "pace": "03:24",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Modo entreno, molestias en piramidal.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-11-23-azkoitia-10km",
+      "date": "2019-11-23",
+      "name": "Azkoitia 10km",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:00",
+      "pace": "03:24",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Corriendo tranquilo, suelo delicado.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-11-02-carrera-9-9k",
+      "date": "2019-11-02",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 9.89,
+      "elevationGainM": 91,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:56",
+      "pace": "03:31",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Primer 5 en 17 min, asegurar sub 35.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-10-19-eltxo-trail-motza",
+      "date": "2019-10-19",
+      "name": "Eltxo Trail Motza",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 8.06,
+      "elevationGainM": 307,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:36:20",
+      "pace": "04:30",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º",
+      "notes": "Remontando, precaución con el piramidal.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-10-12-carrera-7-5k",
+      "date": "2019-10-12",
+      "name": "Carrera 7,5K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.45,
+      "elevationGainM": 114,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:26:04",
+      "pace": "03:30",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "8º",
+      "notes": "Sin arriesgar en glúteo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-10-06-carrera-10-5k",
+      "date": "2019-10-06",
+      "name": "Carrera 10,5K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.46,
+      "elevationGainM": 123,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:37:12",
+      "pace": "03:33",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º",
+      "notes": "Primer test tras lesión del piramidal.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-06-15-urrestillako-krosa",
+      "date": "2019-06-15",
+      "name": "Urrestillako Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 8.66,
+      "elevationGainM": 73,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:32:05",
+      "pace": "03:42",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "5º",
+      "notes": "Test tras casi 2 años.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2019-03-30-mm-21-1k",
+      "date": "2019-03-30",
+      "name": "MM 21,1K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.12,
+      "elevationGainM": 157,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:33:32",
+      "pace": "04:25",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Primeros 12,5kms sub 4/km, luego desconexión.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2018-10-14-bkt-zamudio-larga",
+      "date": "2018-10-14",
+      "name": "BKT Zamudio Larga",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 20.72,
+      "elevationGainM": 615,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:35:16",
+      "pace": "04:35",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": "Rain"
+      },
+      "ranking": "",
+      "notes": "Diluvio universal.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-11-04-xiii-antxintxika-lasterketa",
+      "date": "2017-11-04",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.1,
+      "elevationGainM": 130,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:25",
+      "pace": "03:24",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "6º / 359 - 1º Soraluze",
+      "notes": "Muy mal día pero dado todo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-10-28-v-asier-cuevas-lasterketa",
+      "date": "2017-10-28",
+      "name": "V. Asier Cuevas Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.5,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:24:02",
+      "pace": "03:12",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º",
+      "notes": "Prácticamente solo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-10-14-arrasate-onati",
+      "date": "2017-10-14",
+      "name": "Arrasate - Oñati",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 11.7,
+      "elevationGainM": 220,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:41:00",
+      "pace": "03:30",
+      "avgHr": null,
+      "weather": {
+        "tempC": 28,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": "Clear"
+      },
+      "ranking": "7º / 178",
+      "notes": "28º de calor.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-09-16-berrobiko-krosa",
+      "date": "2017-09-16",
+      "name": "Berrobiko krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.5,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:24:27",
+      "pace": "03:15",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º",
+      "notes": "Liderando hasta km 4,5.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-08-05-malkar-krosa",
+      "date": "2017-08-05",
+      "name": "Malkar Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.3,
+      "elevationGainM": 400,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:41:04",
+      "pace": "03:59",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º",
+      "notes": "Test ritmo alegre.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-06-25-carrera-11-4k",
+      "date": "2017-06-25",
+      "name": "Carrera 11,4K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 11.4,
+      "elevationGainM": 508,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:57:33",
+      "pace": "05:02",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "3º",
+      "notes": "Caída incluida sin consecuencias.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-06-17-korpus-10km",
+      "date": "2017-06-17",
+      "name": "Korpus 10km",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:12",
+      "pace": "03:31",
+      "avgHr": null,
+      "weather": {
+        "tempC": 40,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": "Clear"
+      },
+      "ranking": "19 / 20",
+      "notes": "Bajo 40º, terminando fuerte. Entrenamiento de calidad. ",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-04-01-mm-azkoitia-azpeitia",
+      "date": "2017-04-01",
+      "name": "MM Azkoitia Azpeitia",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.45,
+      "elevationGainM": 176,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:15:23",
+      "pace": "03:30",
+      "avgHr": 175,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Sin apenas mentalizar tras semana dura.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2017-01-29-idiazabalgo-krosa",
+      "date": "2017-01-29",
+      "name": "Idiazabalgo Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.3,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:50",
+      "pace": "03:28",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Mal de tripas y sin ritmo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-12-18-bkt-etapa-8",
+      "date": "2016-12-18",
+      "name": "Bkt etapa 8",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 9,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:39:25",
+      "pace": "04:22",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º",
+      "notes": "BKT Trail Short Winner.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-11-26-azkoitiko-herri-lasterketa",
+      "date": "2016-11-26",
+      "name": "Azkoitiko herri lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:32:56",
+      "pace": "03:17",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "4º",
+      "notes": "MMP en 10kms.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-11-13-bkt-7-zamudio",
+      "date": "2016-11-13",
+      "name": "BKT 7 - Zamudio",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 11.6,
+      "elevationGainM": 480,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:53:00",
+      "pace": "04:34",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Sin arriesgar.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-11-05-soraluze-bergara",
+      "date": "2016-11-05",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 120,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:32:52",
+      "pace": "03:17",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "8º / 350 - 1º Soraluze",
+      "notes": "Antxintxika Lasterketa. Grandes sensaciones, se que tenía más ritmo pero he ido cómodo con otro corredor",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-10-22-asier-cuevas-herri-lasterketa",
+      "date": "2016-10-22",
+      "name": "Asier Cuevas Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.5,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:24:10",
+      "pace": "03:13",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "4º",
+      "notes": "MMP en 5km (15:50).",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-10-16-bkt-6",
+      "date": "2016-10-16",
+      "name": "BKT 6",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 10.67,
+      "elevationGainM": 464,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:43:33",
+      "pace": "04:04",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Buenas piernas pero estómago obligó a bajar ritmo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-09-18-bkt-arboleda-5a-etapa",
+      "date": "2016-09-18",
+      "name": "BKT Arboleda - 5ª Etapa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 10.89,
+      "elevationGainM": 462,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:45:55",
+      "pace": "04:12",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Sensaciones malísimas.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-08-14-carrera-trail-9-2k",
+      "date": "2016-08-14",
+      "name": "Carrera Trail",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 9.17,
+      "elevationGainM": 265,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:56",
+      "pace": "03:48",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º",
+      "notes": "A muerte.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-07-09-markina-atletismo-eguna",
+      "date": "2016-07-09",
+      "name": "Markina Atletismo eguna",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.8,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:25:52",
+      "pace": "03:18",
+      "avgHr": null,
+      "weather": {
+        "tempC": 34,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": "Clear"
+      },
+      "ranking": "2º",
+      "notes": "34ºC y humedad, vuelta al asfalto.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-06-19-bkt-bilbao-4a-etapa",
+      "date": "2016-06-19",
+      "name": "BKT Bilbao 4ª etapa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 9.75,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:38:15",
+      "pace": "03:55",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º / 225",
+      "notes": "Batalla rápida.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-05-15-bkt-3-morga",
+      "date": "2016-05-15",
+      "name": "Bkt 3 Morga",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 10.12,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:46:16",
+      "pace": "04:34",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º",
+      "notes": "Muy dura por el barro.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-04-17-bkt-2",
+      "date": "2016-04-17",
+      "name": "BKT 2",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 9.5,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:42:47",
+      "pace": "04:30",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º / 195",
+      "notes": "Muy dura al principio.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-04-01-tmt-nocturna",
+      "date": "2016-04-01",
+      "name": "TMT Nocturna",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 20,
+      "elevationGainM": 400,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:12:44",
+      "pace": "03:38",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º / 152",
+      "notes": "Muy recomendable. He corrido la primera parte hasta el jamón controlando el ritmo que me interesaba y luego he empezado a tantear a los demás, del km 5 al 7 varios ataques hasta que me he ido solo. En el km 11, avituallamiento y me he parado a hablar, me ha alcanzado el que iba 2º y ahí he salido y le he atacado cuesta arriba y en el falso llano hasta meta corriendo a 3:2xmin/km y llegando con 3 minutos de ventaja.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-03-20-bkt-1-arrieta",
+      "date": "2016-03-20",
+      "name": "Bkt 1 Arrieta",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 20.7,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:41:00",
+      "pace": "04:52",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "En cabeza en km 6, desvío por recorrido largo.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-03-05-cross-ibaeta-aingeru",
+      "date": "2016-03-05",
+      "name": "Cross Ibaeta - Aingeru",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "cross",
+      "distanceKm": 6.2,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:22:15",
+      "pace": "03:35",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "3º / 60",
+      "notes": "Desganado al inicio, más animado luego.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-02-20-zumaia-herri-lasterketa-corta",
+      "date": "2016-02-20",
+      "name": "Zumaia Herri Lasterketa Corta",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.6,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:18:17",
+      "pace": "03:15",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2016-01-31-carrera-idiazabal",
+      "date": "2016-01-31",
+      "name": "Carrera Idiazabal",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.25,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:30",
+      "pace": "03:21",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "4º / 555 / 3º senior",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-12-31-san-silvestre-zegama",
+      "date": "2015-12-31",
+      "name": "San Silvestre Zegama",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.25,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:17:09",
+      "pace": "03:16",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "4º / 300",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-12-27-bkt-corta-motza",
+      "date": "2015-12-27",
+      "name": "Bkt corta - motza",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 8.76,
+      "elevationGainM": 419,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:39:09",
+      "pace": "04:27",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-12-19-carrera-deba-corta",
+      "date": "2015-12-19",
+      "name": "Carrera Deba Corta",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 6.55,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:21:49",
+      "pace": "03:19",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-12-12-orioko-herri-lasterketa",
+      "date": "2015-12-12",
+      "name": "Orioko Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.17,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:34",
+      "pace": "03:22",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "5º",
+      "notes": "Tiempo anotado en título: 34:34.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-11-28-xiii-berrobi-herri-krosa",
+      "date": "2015-11-28",
+      "name": "XIII Berrobi Herri Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.5,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:24:48",
+      "pace": "03:18",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "4º",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-11-21-azkoitia-herri-lasterketa",
+      "date": "2015-11-21",
+      "name": "Azkoitia Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:33:39",
+      "pace": "03:21",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "9º / 348",
+      "notes": "MMP.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-11-14-mutriku-herri-krosa",
+      "date": "2015-11-14",
+      "name": "Mutriku Herri Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.13,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:16:50",
+      "pace": "03:16",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "1º",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-10-31-soraluze-antxintxika",
+      "date": "2015-10-31",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.07,
+      "elevationGainM": 135,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:34",
+      "pace": "03:25",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "13 / 413 - 1º Soraluze",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-10-24-asier-cuevas-herri-lasterketa",
+      "date": "2015-10-24",
+      "name": "Asier Cuevas Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 7.15,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:23:30",
+      "pace": "03:17",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "6º",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-10-10-xxxii-arrasate-onati",
+      "date": "2015-10-10",
+      "name": "XXXII Arrasate-Oñati Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 12,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:41:49",
+      "pace": "03:29",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-10-03-zakila-bira",
+      "date": "2015-10-03",
+      "name": "Zakila bira",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 20.43,
+      "elevationGainM": 234,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:12:44",
+      "pace": "03:33",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-09-27-bkt5-luzea-larga",
+      "date": "2015-09-27",
+      "name": "BKT5 Luzea-Larga (La Arboleda)",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 21.57,
+      "elevationGainM": 997,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:36:28",
+      "pace": "04:28",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "6º",
+      "notes": "Top 10 tras 4 años.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-08-30-lezamako-mugetatik-mendi",
+      "date": "2015-08-30",
+      "name": "Lezamako Mugetatik Mendi Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 26.63,
+      "elevationGainM": 1118,
+      "finished": true,
+      "dnfReason": "",
+      "time": "02:13:46",
+      "pace": "05:01",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-08-16-villasuso-castilla-y-leon",
+      "date": "2015-08-16",
+      "name": "Villasuso, Castilla y León",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 20.6,
+      "elevationGainM": 783,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:41:54",
+      "pace": "04:56",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-07-12-euskadi-trail",
+      "date": "2015-07-12",
+      "name": "Euskadi",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 20.97,
+      "elevationGainM": 1248,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:53:36",
+      "pace": "05:24",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-05-17-bkt-barakaldo",
+      "date": "2015-05-17",
+      "name": "BKT Barakaldo",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 20.78,
+      "elevationGainM": 1129,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:55:40",
+      "pace": "05:33",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Fatal.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2015-03-28-mm-azkoitia-azpeitia",
+      "date": "2015-03-28",
+      "name": "MM Azkoitia-Azpeitia",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.09,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:24:11",
+      "pace": "03:59",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2014-12-31-ss-zegama",
+      "date": "2014-12-31",
+      "name": "SS Zegama",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.25,
+      "elevationGainM": 71,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:20:30",
+      "pace": "03:54",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Echando pestes.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2014-10-11-arrasate-onati",
+      "date": "2014-10-11",
+      "name": "Arrasate Oñati",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 11.87,
+      "elevationGainM": 112,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:45:15",
+      "pace": "03:48",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2014-09-07-elexalde-basque-country",
+      "date": "2014-09-07",
+      "name": "Elexalde, Basque Country",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 41.18,
+      "elevationGainM": 2064,
+      "finished": true,
+      "dnfReason": "",
+      "time": "04:17:12",
+      "pace": "06:14",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2014-08-17-carrera-21-25k",
+      "date": "2014-08-17",
+      "name": "Carrera 21,25K",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 21.25,
+      "elevationGainM": 916,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:54:14",
+      "pace": "05:22",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Sin título.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2014-04-20-medina-de-pomar",
+      "date": "2014-04-20",
+      "name": "Medina De Pomar, CL",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 31.04,
+      "elevationGainM": 589,
+      "finished": true,
+      "dnfReason": "",
+      "time": "02:44:58",
+      "pace": "05:18",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "23/30",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2013-12-31-zegama",
+      "date": "2013-12-31",
+      "name": "Zegama",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 5.28,
+      "elevationGainM": 78,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:21:33",
+      "pace": "04:05",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2013-10-12-arrasate-onati",
+      "date": "2013-10-12",
+      "name": "Arrasate Oñati",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 11.76,
+      "elevationGainM": 167,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:45:40",
+      "pace": "03:52",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2012-10-20-sin-titulo",
+      "date": "2012-10-20",
+      "name": "Sin título",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 6.69,
+      "elevationGainM": 76,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:23:50",
+      "pace": "03:34",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2012-09-02-sin-titulo",
+      "date": "2012-09-02",
+      "name": "Sin título",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 40.74,
+      "elevationGainM": 2006,
+      "finished": true,
+      "dnfReason": "",
+      "time": "04:08:10",
+      "pace": "06:05",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2012-06-02-hiru-handiak",
+      "date": "2012-06-02",
+      "name": "Hiru Handiak",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 27.2,
+      "elevationGainM": 1156,
+      "finished": false,
+      "dnfReason": "Golpe en la rodilla bajando de Gorbea",
+      "time": "03:19:14",
+      "pace": "07:19",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "DNF golpe en la rodilla bajando de Gorbea.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2012-02-19-apuko",
+      "date": "2012-02-19",
+      "name": "Apuko",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 10.74,
+      "elevationGainM": 949,
+      "finished": false,
+      "dnfReason": "Retirado",
+      "time": "01:11:01",
+      "pace": "06:37",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Apuko retirado.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2012-01-15-cross-okondo",
+      "date": "2012-01-15",
+      "name": "Cross Okondo",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "cross",
+      "distanceKm": 4.3,
+      "elevationGainM": 36,
+      "finished": false,
+      "dnfReason": "Retirado",
+      "time": "00:20:39",
+      "pace": "04:48",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Cross Okondo - retirado.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-11-05-sin-titulo",
+      "date": "2011-11-05",
+      "name": "Antxintxika Lasterketa - Soraluze / Bergara",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.24,
+      "elevationGainM": 117,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:38:29",
+      "pace": "03:45",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "2º Soraluze",
+      "notes": "He salido muy rápido y lo he pagado. Petada monumental",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-10-09-sin-titulo",
+      "date": "2011-10-09",
+      "name": "Sin título",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 13.66,
+      "elevationGainM": 597,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:17:45",
+      "pace": "05:42",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-09-17-elgoibar-gau-krosa",
+      "date": "2011-09-17",
+      "name": "Elgoibar Gau Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 8.08,
+      "elevationGainM": 87,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:30:51",
+      "pace": "03:49",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-08-28-lezama-mendi-lasterketa",
+      "date": "2011-08-28",
+      "name": "Lezama Mendi Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 24.79,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "02:07:21",
+      "pace": "05:08",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-08-06-malkar-mendi-kros-lasterketa-2011",
+      "date": "2011-08-06",
+      "name": "Malkar Mendi Kros Lasterketa 2011",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 10.2,
+      "elevationGainM": 435,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:43:25",
+      "pace": "04:15",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-07-10-zumaiako-flysh-mendi-lasterketa-2011",
+      "date": "2011-07-10",
+      "name": "Zumaiako Flysh Mendi Lasterketa 2011",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 30.53,
+      "elevationGainM": 1361,
+      "finished": true,
+      "dnfReason": "",
+      "time": "02:41:18",
+      "pace": "05:17",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-06-19-arno-mendi-lasterketa",
+      "date": "2011-06-19",
+      "name": "Arno Mendi Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 22.11,
+      "elevationGainM": 1050,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:49:15",
+      "pace": "04:56",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-06-12-zierbena-lasterketa",
+      "date": "2011-06-12",
+      "name": "Zierbena lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 22.85,
+      "elevationGainM": 1105,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:56:50",
+      "pace": "05:07",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-05-22-sin-titulo",
+      "date": "2011-05-22",
+      "name": "Sin título",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 14.86,
+      "elevationGainM": 743,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:12:42",
+      "pace": "04:54",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-04-30-arratzu-urdaibai",
+      "date": "2011-04-30",
+      "name": "Arratzu Urdaibai",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 29.84,
+      "elevationGainM": 1822,
+      "finished": true,
+      "dnfReason": "",
+      "time": "03:23:08",
+      "pace": "06:48",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Menuda petada, mucho cadáver, qué dura la carrera.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-04-10-orioko-herri-lasterketa",
+      "date": "2011-04-10",
+      "name": "Orioko Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 17.92,
+      "elevationGainM": 860,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:34:15",
+      "pace": "05:16",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-03-26-azkoitia-azpeitia",
+      "date": "2011-03-26",
+      "name": "Azkoitia Azpeitia",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 18.55,
+      "elevationGainM": 120,
+      "finished": false,
+      "dnfReason": "Plantas de los pies quemando desde el km 5",
+      "time": "01:06:28",
+      "pace": "03:35",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Retirada por plantas de los pies quemando desde el km 5, demasiado sufrimiento.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-03-20-udaberri-lasterketa",
+      "date": "2011-03-20",
+      "name": "Udaberri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.2,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:34:55",
+      "pace": "03:25",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "3º universitario",
+      "notes": "Mi primer sub 35 en 10k.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-02-26-zumaiako-herri-lasterketa",
+      "date": "2011-02-26",
+      "name": "Zumaiako Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.26,
+      "elevationGainM": 57,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:36:50",
+      "pace": "03:35",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Tiempo de perros.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-02-06-cross-gorostiza-barakaldo",
+      "date": "2011-02-06",
+      "name": "Cross Gorostiza Barakaldo",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "cross",
+      "distanceKm": 9.21,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:08",
+      "pace": "03:49",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-01-30-idiazabalgo-krosa",
+      "date": "2011-01-30",
+      "name": "IdiazabalGO Krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10.27,
+      "elevationGainM": 89,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:37:39",
+      "pace": "03:40",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2011-01-16-cross-campeonato-euskadi-cross-largo",
+      "date": "2011-01-16",
+      "name": "Cross campeonato Euskadi Cross largo",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "cross",
+      "distanceKm": 10.03,
+      "elevationGainM": 44,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:41:07",
+      "pace": "04:06",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-12-26-cross-euskadi-corto-con-nieve-y-hielo",
+      "date": "2010-12-26",
+      "name": "Cross Euskadi Corto con nieve y hielo",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "cross",
+      "distanceKm": 4.01,
+      "elevationGainM": 18,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:14:55",
+      "pace": "03:43",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-11-27-azkoitia-herri-lasterketa",
+      "date": "2010-11-27",
+      "name": "Azkoitia Herri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:53",
+      "pace": "03:35",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-10-17-15k-donostia-klasikoa",
+      "date": "2010-10-17",
+      "name": "15k Donostia klasikoa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 15.17,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:53:29",
+      "pace": "03:32",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-10-02-zakila-bira",
+      "date": "2010-10-02",
+      "name": "Zakila Bira",
+      "location": {
+        "lat": 43.2965,
+        "lng": -2.2572,
+        "street_view": "https://maps.app.goo.gl/Q3uzCVrY5t9nokmv6"
+      },
+      "modality": "road",
+      "distanceKm": 20.05,
+      "elevationGainM": 250,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:16:25",
+      "pace": "03:51",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": 0,
+        "windSpeedKmh": 11.5,
+        "condition": "Clear"
+      },
+      "ranking": "26 / 657",
+      "notes": "Buenas sensaciones, viento ligero al final.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/zakila-bira-2010-zumaia-1215101",
+        "wikilocEmbedId": "1215101"
+      }
+    },
+    {
+      "id": "2010-09-26-josetxu-imaz-10k",
+      "date": "2010-09-26",
+      "name": "Josetxu Imaz 10k",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:35:08",
+      "pace": "03:31",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Casi sub 35 en mi segundo 10k después de maratón de monte.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-09-11-elgoibarko-gau-krosa",
+      "date": "2010-09-11",
+      "name": "Elgoibarko Gau krosa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 6.36,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:22:16",
+      "pace": "03:30",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-09-05-mendata-ezagutuz-mendi-maratoia-2010",
+      "date": "2010-09-05",
+      "name": "Mendata Ezagutuz Mendi Maratoia 2010",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 40.51,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "04:09:55",
+      "pace": "06:10",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-05-16-medio-maraton-record-personal",
+      "date": "2010-05-16",
+      "name": "Medio maratón Récord personal",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 21.1,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:19:40",
+      "pace": "03:47",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2009-10-03-zakila-bira",
+      "date": "2009-10-03",
+      "name": "Zakila Bira",
+      "location": {
+        "lat": 43.2965,
+        "lng": -2.2572,
+        "street_view": "https://maps.app.goo.gl/Q3uzCVrY5t9nokmv6"
+      },
+      "modality": "road",
+      "distanceKm": 20.05,
+      "elevationGainM": 250,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:17:49",
+      "pace": "03:54",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": 0,
+        "windSpeedKmh": 11.5,
+        "condition": "Clear"
+      },
+      "ranking": "74 / 724",
+      "notes": "Buenas sensaciones, viento ligero al final.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/zakila-bira-2010-zumaia-1215101",
+        "wikilocEmbedId": "1215101"
+      }
+    },
+    {
+      "id": "2010-04-25-alona-mendi-igoera-debut-en-trail",
+      "date": "2010-04-25",
+      "name": "Aloña Mendi Igoera, debut en Trail",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 15.5,
+      "elevationGainM": 1200,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:44:55",
+      "pace": "06:46",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "169 / 246",
+      "notes": "",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-03-21-udaberri-lasterketa",
+      "date": "2010-03-21",
+      "name": "Udaberri Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 10,
+      "elevationGainM": 0,
+      "finished": true,
+      "dnfReason": "",
+      "time": "00:36:02",
+      "pace": "03:36",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "4 universitario",
+      "notes": "Primer 10000 oficial, debut después de la rotura de soleo. He terminado muy justo muscularmente",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-03-27-mm-azkoitia-azpeitia",
+      "date": "2010-03-27",
+      "name": "MM Azkoitia Azpeitia",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 16,
+      "elevationGainM": 50,
+      "finished": false,
+      "dnfReason": "Soleo muy cargado y he decidido no arriesgar",
+      "time": "00:59:59",
+      "pace": "",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "Iba bien con la liebre de sub1h20 para atacar mi primer sub 1h20 en mi debut, pero he decidido retirarme. Primera Azkoitia - Azpeitia",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-06-19-korpus-10k",
+      "date": "2010-06-19",
+      "name": "Korpus 10k",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 4,
+      "elevationGainM": 0,
+      "finished": false,
+      "dnfReason": "Mucho calor, y el soleo muy sobrecargado",
+      "time": "00:14:35",
+      "pace": "",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "No ha sido buena idea correrla, he tenido que retirarme por precaución.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    }
+  ],
+  "manualPbs": [
+    {
+      "id": "pb-1798542221630",
+      "distanceKm": 5,
+      "time": "00:15:35",
+      "date": "2017-10-28",
+      "sourceRace": "Asier Cuevas 2017 - 2º",
+      "notes": ""
+    },
+    {
+      "id": "pb-1798542293712",
+      "distanceKm": 10,
+      "time": "00:32:44",
+      "date": "2016-11-26",
+      "sourceRace": "Azkoitiko Herri Lasterketa 4º",
+      "notes": ""
+    }
+  ]
+}
