@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-29T16:42:36.730Z",
+  "exportedAt": "2026-12-29T16:45:20.177Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -1989,19 +1989,19 @@
     {
       "id": "2019-10-12-carrera-7-5k",
       "date": "2019-10-12",
-      "name": "Carrera 7,5K",
+      "name": "Asier Cuevas Herri Lasterketa",
       "location": {
         "lat": null,
         "lng": null,
         "street_view": ""
       },
       "modality": "road",
-      "distanceKm": 7.45,
-      "elevationGainM": 114,
+      "distanceKm": 7.5,
+      "elevationGainM": 70,
       "finished": true,
       "dnfReason": "",
       "time": "00:26:04",
-      "pace": "03:29",
+      "pace": "03:28",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -2010,7 +2010,7 @@
         "condition": ""
       },
       "ranking": "8º",
-      "notes": "Sin arriesgar el glúteo. Mal de sensaciones",
+      "notes": "Sin arriesgar el glúteo. Mal de sensaciones. Circuito nuevo, se me ha atragantado la cuesta de Arragueta.",
       "link": "",
       "route": {
         "wikilocUrl": "",
