@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-29T15:48:28.028Z",
+  "exportedAt": "2026-12-29T16:01:01.638Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -4770,6 +4770,37 @@
       },
       "ranking": "",
       "notes": "No ha sido buena idea correrla, he tenido que retirarme por precaución.",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2009-11-08-behobia-san-sebastian",
+      "date": "2009-11-08",
+      "name": "Behobia - San Sebastian",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "road",
+      "distanceKm": 20,
+      "elevationGainM": 210,
+      "finished": true,
+      "dnfReason": "",
+      "time": "01:17:03",
+      "pace": "03:51",
+      "avgHr": null,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "",
+      "notes": "",
       "link": "",
       "route": {
         "wikilocUrl": "",
