@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-29T16:28:45.627Z",
+  "exportedAt": "2026-12-29T16:39:04.865Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -656,19 +656,19 @@
     {
       "id": "2025-07-05-carrera-7-5k",
       "date": "2025-07-05",
-      "name": "Carrera 7,5K",
+      "name": "Markina Atletismo Eguna",
       "location": {
         "lat": null,
         "lng": null,
         "street_view": ""
       },
       "modality": "road",
-      "distanceKm": 7.48,
+      "distanceKm": 7.5,
       "elevationGainM": 51,
       "finished": true,
       "dnfReason": "",
       "time": "00:26:47",
-      "pace": "03:35",
+      "pace": "03:34",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -699,7 +699,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:26:38",
-      "pace": "03:48",
+      "pace": "03:47",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -707,8 +707,8 @@
         "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "",
-      "notes": "Probando una vuelta, quitándome el miedo de los vértigos y muy bien, bastante fácil. Km 6 ya muy relax.",
+      "ranking": "1",
+      "notes": "Probando una vuelta, quitándome el miedo de los vértigos y muy bien, bastante fácil. Km 6 ya muy relax. Victoria después de la última en octubre del 2019 en Orendain.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -842,7 +842,7 @@
     {
       "id": "2025-01-26-entrenamiento-calidad-eolo",
       "date": "2025-01-26",
-      "name": "Entrenamiento de calidad con Eolo",
+      "name": "Las Arenas - Bilbao",
       "location": {
         "lat": null,
         "lng": null,
@@ -854,7 +854,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:46:06",
-      "pace": "03:47",
+      "pace": "03:46",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -863,7 +863,7 @@
         "condition": ""
       },
       "ranking": "",
-      "notes": "Día con mucho viento.",
+      "notes": "Día con mucho viento. Entrenamiento de calidad con Eolo. Todo el rato viento en contra y ha sido imposible correr bien hasta bajar desde el Puente Euskalduna y pasar por el Museo Maritimo.\n\nPor fin he corrido esta carrera clásica, una pena tener tan malas sensaciones.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -1028,14 +1028,14 @@
     {
       "id": "2024-07-06-markina-lasterketa",
       "date": "2024-07-06",
-      "name": "Markina Lasterketa",
+      "name": "Markina Atletismo Eguna",
       "location": {
         "lat": null,
         "lng": null,
         "street_view": ""
       },
       "modality": "road",
-      "distanceKm": 7.48,
+      "distanceKm": 7.5,
       "elevationGainM": 58,
       "finished": true,
       "dnfReason": "",
@@ -1462,14 +1462,14 @@
     {
       "id": "2023-07-08-markina",
       "date": "2023-07-08",
-      "name": "Markina",
+      "name": "Markina Atletismo Eguna",
       "location": {
         "lat": null,
         "lng": null,
         "street_view": ""
       },
       "modality": "road",
-      "distanceKm": 7.49,
+      "distanceKm": 7.5,
       "elevationGainM": 51,
       "finished": true,
       "dnfReason": "",
@@ -3942,19 +3942,19 @@
     {
       "id": "2011-08-28-lezama-mendi-lasterketa",
       "date": "2011-08-28",
-      "name": "Lezama Mendi Lasterketa",
+      "name": "Lezamako Mugetatik Mendi Lasterketa",
       "location": {
         "lat": null,
         "lng": null,
         "street_view": ""
       },
       "modality": "trail",
-      "distanceKm": 24.79,
-      "elevationGainM": 0,
+      "distanceKm": 25,
+      "elevationGainM": 1200,
       "finished": true,
       "dnfReason": "",
       "time": "02:07:21",
-      "pace": "05:08",
+      "pace": "05:05",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -3962,8 +3962,8 @@
         "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "",
-      "notes": "",
+      "ranking": "15 / 165",
+      "notes": "Campeonato de Euskadi, mejorando 6 minutos lo de un año antes.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -4832,6 +4832,37 @@
       },
       "ranking": "",
       "notes": "Amo el calor😊 hasta el km 8 un poco por delante de la liebre de 1h30, iba muy bien y he decidido tirar adelante. Adelantando todo el tiempo, me decía de quedarme en grupo...pero a los sg me iba para adelante 🤣 bien de pulso, 153 de FC media⛅",
+      "link": "",
+      "route": {
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
+      }
+    },
+    {
+      "id": "2010-08-29-lezamako-mugetatik-mendi-lasterketa",
+      "date": "2010-08-29",
+      "name": "Lezamako Mugetatik Mendi Lasterketa",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "street_view": ""
+      },
+      "modality": "trail",
+      "distanceKm": 25,
+      "elevationGainM": 1200,
+      "finished": true,
+      "dnfReason": "",
+      "time": "02:13:23",
+      "pace": "05:20",
+      "avgHr": 178,
+      "weather": {
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
+        "condition": ""
+      },
+      "ranking": "14 / 154",
+      "notes": "",
       "link": "",
       "route": {
         "wikilocUrl": "",
