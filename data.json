@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-29T16:39:04.865Z",
+  "exportedAt": "2026-12-29T16:42:36.730Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -2462,11 +2462,11 @@
       },
       "modality": "road",
       "distanceKm": 10,
-      "elevationGainM": 0,
+      "elevationGainM": 60,
       "finished": true,
       "dnfReason": "",
-      "time": "00:32:56",
-      "pace": "03:17",
+      "time": "00:32:44",
+      "pace": "03:16",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -2475,7 +2475,7 @@
         "condition": ""
       },
       "ranking": "4º",
-      "notes": "MMP en 10kms.",
+      "notes": "MMP en 10kms. No he querido disputar el tercer puesto, he levantado el pie.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -2647,12 +2647,12 @@
         "street_view": ""
       },
       "modality": "trail",
-      "distanceKm": 9.17,
-      "elevationGainM": 265,
+      "distanceKm": 9.5,
+      "elevationGainM": 340,
       "finished": true,
       "dnfReason": "",
-      "time": "00:34:56",
-      "pace": "03:48",
+      "time": "00:34:01",
+      "pace": "03:34",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -2661,7 +2661,7 @@
         "condition": ""
       },
       "ranking": "1º",
-      "notes": "A muerte.",
+      "notes": "A muerte. Record de la Jabali Trail corta, un sueño que he podido cumplir!!",
       "link": "",
       "route": {
         "wikilocUrl": "",
