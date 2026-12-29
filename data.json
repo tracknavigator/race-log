@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-29T16:21:34.267Z",
+  "exportedAt": "2026-12-29T16:28:45.627Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -2001,7 +2001,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:26:04",
-      "pace": "03:30",
+      "pace": "03:29",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -2010,7 +2010,7 @@
         "condition": ""
       },
       "ranking": "8º",
-      "notes": "Sin arriesgar en glúteo.",
+      "notes": "Sin arriesgar el glúteo. Mal de sensaciones",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -2175,7 +2175,7 @@
     {
       "id": "2017-10-28-v-asier-cuevas-lasterketa",
       "date": "2017-10-28",
-      "name": "V. Asier Cuevas Lasterketa",
+      "name": "Asier Cuevas Herri Lasterketa",
       "location": {
         "lat": null,
         "lng": null,
@@ -2196,7 +2196,7 @@
         "condition": ""
       },
       "ranking": "2º",
-      "notes": "Prácticamente solo.",
+      "notes": "Prácticamente solo. Hasta el km 3 con Ander Sagarzazu en cabeza y luego al juego del gato y el ratón, bajando desde Unzaga a Urkizu he arriesgado para que Julen Teran no me alcance y luego así poder tener margen en meta por ser más rápido que yo.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -2268,7 +2268,7 @@
     {
       "id": "2017-08-05-malkar-krosa",
       "date": "2017-08-05",
-      "name": "Malkar Krosa",
+      "name": "Malkar Mendi Kros Lasterketa",
       "location": {
         "lat": null,
         "lng": null,
@@ -2289,7 +2289,7 @@
         "condition": ""
       },
       "ranking": "2º",
-      "notes": "Test ritmo alegre.",
+      "notes": "Test ritmo alegre. He intentado soltar a Mikel, el que ha ganado, pero estaba más fuerte y me he centrado en asegurar el segundo yendo un poco más tranquilo.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -3973,7 +3973,7 @@
     {
       "id": "2011-08-06-malkar-mendi-kros-lasterketa-2011",
       "date": "2011-08-06",
-      "name": "Malkar Mendi Kros Lasterketa 2011",
+      "name": "Malkar Mendi Kros Lasterketa",
       "location": {
         "lat": null,
         "lng": null,
