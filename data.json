@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-30T15:53:33.216Z",
+  "exportedAt": "2026-12-30T15:57:21.734Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -131,8 +131,8 @@
       "date": "2026-08-28",
       "name": "Bilbao Hiri Krosa",
       "location": {
-        "lat": 43.261715,
-        "lng": -2.92305,
+        "lat": null,
+        "lng": null,
         "street_view": ""
       },
       "modality": "road",
@@ -144,26 +144,26 @@
       "pace": "03:23",
       "avgHr": null,
       "weather": {
-        "tempC": 21.3,
-        "precipitationMm": 0.1,
-        "windSpeedKmh": 18.2,
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "13/1200 / 4º V40M",
-      "notes": "404w cuando mi CP era 383, toda la carrera solo. Mucho calor y con la garganta demasiado seca",
+      "ranking": "",
+      "notes": "404w cuando mi CP era 383, toda la carrera solo.",
       "link": "",
       "route": {
-        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/bilbao-hiri-krosa-303135926",
-        "wikilocEmbedId": "303135926"
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
       }
     },
     {
       "id": "2026-07-31-carrera-4-8k",
       "date": "2026-07-31",
-      "name": "Roberto Cabrejas (Andoain)",
+      "name": "Carrera 4,8K",
       "location": {
-        "lat": 43.212052,
-        "lng": -2.026066,
+        "lat": null,
+        "lng": null,
         "street_view": ""
       },
       "modality": "road",
@@ -175,17 +175,17 @@
       "pace": "03:27",
       "avgHr": null,
       "weather": {
-        "tempC": 22,
-        "precipitationMm": 0.9,
-        "windSpeedKmh": 11.3,
+        "tempC": null,
+        "precipitationMm": null,
+        "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "8/56",
+      "ranking": "",
       "notes": "Andoain con respeto del isquio, bastante constante en Watios.",
       "link": "",
       "route": {
-        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/roberto-cabrejas-andoain-303138323",
-        "wikilocEmbedId": "303138323"
+        "wikilocUrl": "",
+        "wikilocEmbedId": ""
       }
     },
     {
@@ -4924,6 +4924,10 @@
         "lat": 43.087595,
         "lng": -2.320057,
         "street_view": ""
+      },
+      "route": {
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/urola-trena-maratoi-erdia-251575146",
+        "wikilocEmbedId": "251575146"
       },
       "link": "",
       "notes": "Cuesta abajo del km 2 al 12 con 200m de desnivel negativo"
