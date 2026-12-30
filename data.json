@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-30T15:57:21.734Z",
+  "exportedAt": "2026-12-30T16:08:04.139Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -131,8 +131,8 @@
       "date": "2026-08-28",
       "name": "Bilbao Hiri Krosa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.261668,
+        "lng": -2.923023,
         "street_view": ""
       },
       "modality": "road",
@@ -142,28 +142,28 @@
       "dnfReason": "",
       "time": "00:19:56",
       "pace": "03:23",
-      "avgHr": null,
+      "avgHr": 175,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 21.3,
+        "precipitationMm": 0.1,
+        "windSpeedKmh": 18.2,
         "condition": ""
       },
-      "ranking": "",
+      "ranking": "13/1200 - 4º V40M",
       "notes": "404w cuando mi CP era 383, toda la carrera solo.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/bilbao-hiri-krosa-303135926",
+        "wikilocEmbedId": "303135926"
       }
     },
     {
       "id": "2026-07-31-carrera-4-8k",
       "date": "2026-07-31",
-      "name": "Carrera 4,8K",
+      "name": "Roberto Cabrejas (Andoain)",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.212035,
+        "lng": -2.026119,
         "street_view": ""
       },
       "modality": "road",
@@ -173,19 +173,19 @@
       "dnfReason": "",
       "time": "00:16:31",
       "pace": "03:27",
-      "avgHr": null,
+      "avgHr": 169,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 22,
+        "precipitationMm": 0.9,
+        "windSpeedKmh": 11.3,
         "condition": ""
       },
-      "ranking": "",
+      "ranking": "8º/56",
       "notes": "Andoain con respeto del isquio, bastante constante en Watios.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/roberto-cabrejas-andoain-303138323",
+        "wikilocEmbedId": "303138323"
       }
     },
     {
