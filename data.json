@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-30T15:00:52.824Z",
+  "exportedAt": "2026-12-30T15:19:27.734Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -29,8 +29,8 @@
       "notes": "Super buenas sensaciones.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/santxibiri-lasterketa-303131817",
+        "wikilocEmbedId": "303131817"
       }
     },
     {
@@ -339,8 +339,8 @@
       "notes": "Ritmo real 3.28min/km Plan S, entrando de lado a lado gozando.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/urola-trena-maratoi-erdia-251575146",
+        "wikilocEmbedId": "251575146"
       }
     },
     {
