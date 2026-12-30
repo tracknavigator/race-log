@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-30T11:25:48.226Z",
+  "exportedAt": "2026-12-30T15:00:52.824Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -2237,28 +2237,28 @@
     {
       "id": "2017-09-16-berrobiko-krosa",
       "date": "2017-09-16",
-      "name": "Berrobiko krosa",
+      "name": "Berrobi Herri Krosa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.144876,
+        "lng": -2.025427,
         "street_view": ""
       },
       "modality": "road",
       "distanceKm": 7.5,
-      "elevationGainM": 0,
+      "elevationGainM": 70,
       "finished": true,
       "dnfReason": "",
       "time": "00:24:27",
       "pace": "03:15",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 11.4,
+        "precipitationMm": 4.8,
+        "windSpeedKmh": 12.4,
         "condition": ""
       },
       "ranking": "2º",
-      "notes": "Liderando hasta km 4,5.",
+      "notes": "Liderando hasta km 4,5. Luego ya se me ha ido el compañero de aventuras y me he quedado en tierra de nadie y he corrido solo gestionando casi el minuto que tenía de ventaja respecto al 3º",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -2642,8 +2642,8 @@
       "date": "2016-08-14",
       "name": "Carrera Trail",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.083595,
+        "lng": -3.314749,
         "street_view": ""
       },
       "modality": "trail",
@@ -2655,17 +2655,17 @@
       "pace": "03:34",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 24.7,
+        "precipitationMm": 0,
+        "windSpeedKmh": 9.2,
         "condition": ""
       },
       "ranking": "1º",
       "notes": "A muerte. Record de la Jabali Trail corta, un sueño que he podido cumplir!!",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/jabali-trail-2016-trail-corto-motza-14446551",
+        "wikilocEmbedId": "14446551"
       }
     },
     {
@@ -3074,24 +3074,24 @@
     {
       "id": "2015-11-28-xiii-berrobi-herri-krosa",
       "date": "2015-11-28",
-      "name": "XIII Berrobi Herri Krosa",
+      "name": "Berrobi Herri Krosa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.144838,
+        "lng": -2.025422,
         "street_view": ""
       },
       "modality": "road",
       "distanceKm": 7.5,
-      "elevationGainM": 0,
+      "elevationGainM": 70,
       "finished": true,
       "dnfReason": "",
       "time": "00:24:48",
       "pace": "03:18",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 9.8,
+        "precipitationMm": 6,
+        "windSpeedKmh": 23.2,
         "condition": ""
       },
       "ranking": "4º",
@@ -3324,26 +3324,26 @@
       "date": "2015-08-30",
       "name": "Lezamako Mugetatik Mendi Lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.273809,
+        "lng": -2.832992,
         "street_view": ""
       },
       "modality": "trail",
       "distanceKm": 26.63,
-      "elevationGainM": 1118,
+      "elevationGainM": 1400,
       "finished": true,
       "dnfReason": "",
       "time": "02:13:46",
       "pace": "05:01",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 25.4,
+        "precipitationMm": 1.9,
+        "windSpeedKmh": 16.1,
         "condition": ""
       },
       "ranking": "",
-      "notes": "",
+      "notes": "En realidad eran 24kms y 1200m+ pero me he desviado mal y he terminado haciendo casi 3kms más...cuando iba 5º y remontando. Al final 21 después de volver al recorrido de \"mi paseo\" en el puesto 60. \n\nÚltimos 7kms el mejor parcial de todos los participantes.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -3353,10 +3353,10 @@
     {
       "id": "2015-08-16-villasuso-castilla-y-leon",
       "date": "2015-08-16",
-      "name": "Villasuso, Castilla y León",
+      "name": "Jabalí Trail 21k",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.083642,
+        "lng": -3.314878,
         "street_view": ""
       },
       "modality": "trail",
@@ -3368,9 +3368,9 @@
       "pace": "04:56",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 16.7,
+        "precipitationMm": 1.6,
+        "windSpeedKmh": 11.2,
         "condition": ""
       },
       "ranking": "",
@@ -3384,32 +3384,32 @@
     {
       "id": "2015-07-12-euskadi-trail",
       "date": "2015-07-12",
-      "name": "Euskadi",
+      "name": "Iñaki Ruiz Mendi Lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.1751,
+        "lng": -2.403409,
         "street_view": ""
       },
       "modality": "trail",
-      "distanceKm": 20.97,
+      "distanceKm": 21.1,
       "elevationGainM": 1248,
       "finished": true,
       "dnfReason": "",
       "time": "01:53:36",
-      "pace": "05:24",
+      "pace": "05:23",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 17.9,
+        "precipitationMm": 0.3,
+        "windSpeedKmh": 16.9,
         "condition": ""
       },
       "ranking": "",
       "notes": "",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/iv-inaki-ruiz-mendi-lasterketa-2015-11880990",
+        "wikilocEmbedId": "11880990"
       }
     },
     {
@@ -3453,7 +3453,7 @@
         "street_view": ""
       },
       "modality": "road",
-      "distanceKm": 21.09,
+      "distanceKm": 21.1,
       "elevationGainM": 0,
       "finished": true,
       "dnfReason": "",
@@ -3570,10 +3570,10 @@
     {
       "id": "2014-08-17-carrera-21-25k",
       "date": "2014-08-17",
-      "name": "Carrera 21,25K",
+      "name": "Jabalí Trail 21k",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.083575,
+        "lng": -3.314663,
         "street_view": ""
       },
       "modality": "trail",
@@ -3585,13 +3585,13 @@
       "pace": "05:22",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 16.4,
+        "precipitationMm": 0,
+        "windSpeedKmh": 12.4,
         "condition": ""
       },
       "ranking": "",
-      "notes": "Sin título.",
+      "notes": "Primera vez que participaba en esta fantástica carrera",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -4934,8 +4934,8 @@
       "name": "MM Azkoitia-Azpeitia",
       "modality": "road",
       "distanceKm": 21.1,
-      "elevationGainM": 0,
-      "goal": "",
+      "elevationGainM": 70,
+      "goal": "MMP (en uno homologado)",
       "bib": "",
       "targetTime": "01:14:30",
       "targetPace": "03:31",
