@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-29T16:45:20.177Z",
+  "exportedAt": "2026-12-30T10:40:13.038Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -315,27 +315,27 @@
     {
       "id": "2026-02-22-i-urola-maratoi-erdia",
       "date": "2026-02-22",
-      "name": "I. Urola Maratoi Erdia",
+      "name": "Urolako Trena Maratoia 21k",
       "location": {
         "lat": null,
         "lng": null,
         "street_view": ""
       },
       "modality": "road",
-      "distanceKm": 21.9,
+      "distanceKm": 21.1,
       "elevationGainM": 19,
       "finished": true,
       "dnfReason": "",
-      "time": "01:12:54",
-      "pace": "03:19",
-      "avgHr": null,
+      "time": "01:13:12",
+      "pace": "03:28",
+      "avgHr": 165,
       "weather": {
         "tempC": null,
         "precipitationMm": null,
         "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "",
+      "ranking": "19º / 750 - 5º V40M",
       "notes": "Ritmo real 3.28min/km Plan S, entrando de lado a lado gozando.",
       "link": "",
       "route": {
@@ -4868,6 +4868,64 @@
         "wikilocUrl": "",
         "wikilocEmbedId": ""
       }
+    }
+  ],
+  "upcomingRaces": [
+    {
+      "id": "up-2026-12-30-deba-herri-lasterketa-2006",
+      "date": "2027-01-10",
+      "name": "Deba Herri Lasterketa",
+      "modality": "road",
+      "distanceKm": 9.5,
+      "elevationGainM": 0,
+      "goal": "",
+      "bib": "",
+      "targetTime": "00:32:15",
+      "targetPace": "03:23",
+      "link": "",
+      "notes": ""
+    },
+    {
+      "id": "up-2027-01-31-idiazabalgo-herri-krosa-3556",
+      "date": "2027-01-31",
+      "name": "Idiazabalgo Herri Krosa",
+      "modality": "road",
+      "distanceKm": 10.3,
+      "elevationGainM": 80,
+      "goal": "",
+      "bib": "",
+      "targetTime": "00:35:20",
+      "targetPace": "03:25",
+      "link": "",
+      "notes": ""
+    },
+    {
+      "id": "up-2027-02-21-urolako-trena-maratoia-21k-8821",
+      "date": "2027-02-21",
+      "name": "Urolako Trena Maratoia 21k",
+      "modality": "mixed",
+      "distanceKm": 21.1,
+      "elevationGainM": 0,
+      "goal": "",
+      "bib": "",
+      "targetTime": "01:12:00",
+      "targetPace": "03:24",
+      "link": "",
+      "notes": "Cuesta abajo del km 2 al 12 con 200m de desnivel negativo"
+    },
+    {
+      "id": "up-2027-03-20-mm-azkoitia-azpeitia-1155",
+      "date": "2027-03-20",
+      "name": "MM Azkoitia-Azpeitia",
+      "modality": "road",
+      "distanceKm": 21.1,
+      "elevationGainM": 0,
+      "goal": "",
+      "bib": "",
+      "targetTime": "01:14:30",
+      "targetPace": "03:31",
+      "link": "",
+      "notes": ""
     }
   ],
   "manualPbs": [
