@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-30T15:19:27.734Z",
+  "exportedAt": "2026-12-30T15:30:39.123Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -100,8 +100,8 @@
       "date": "2026-10-31",
       "name": "Antxintxika Lasterketa - Soraluze / Bergara",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.175378,
+        "lng": -2.412725,
         "street_view": ""
       },
       "modality": "road",
@@ -113,17 +113,17 @@
       "pace": "03:28",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 12.1,
+        "precipitationMm": 0,
+        "windSpeedKmh": 8.2,
         "condition": ""
       },
       "ranking": "1º Soraluze / 1º vet +40",
       "notes": "No estoy fuerte sobre todo mentalmente pero buen día.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/antxintxika-lasterketa-2026-303134266",
+        "wikilocEmbedId": "303134266"
       }
     },
     {
