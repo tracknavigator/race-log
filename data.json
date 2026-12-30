@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-30T10:40:13.038Z",
+  "exportedAt": "2026-12-30T11:25:48.226Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
       "date": "2026-12-27",
       "name": "Santxibiri",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.13037,
+        "lng": -2.542278,
         "street_view": ""
       },
       "modality": "road",
@@ -20,12 +20,12 @@
       "pace": "03:22",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 9.7,
+        "precipitationMm": 10.8,
+        "windSpeedKmh": 13.7,
         "condition": ""
       },
-      "ranking": "1º Veterano A",
+      "ranking": "1º Veterano A / 9º absoluto",
       "notes": "Super buenas sensaciones.",
       "link": "",
       "route": {
@@ -38,8 +38,8 @@
       "date": "2026-12-20",
       "name": "MM Gasteiz",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 42.835659,
+        "lng": -2.686232,
         "street_view": ""
       },
       "modality": "road",
@@ -51,13 +51,13 @@
       "pace": "03:40",
       "avgHr": 155,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 6.3,
+        "precipitationMm": 21.8,
+        "windSpeedKmh": 31,
         "condition": ""
       },
       "ranking": "",
-      "notes": "Reloj puesto pasado 1 km y algo. 1h17min32sg creo, mal día. Demasiada lluvia y frio, músculos destruidos",
+      "notes": "Demasiada lluvia y frio, músculos destruidos. Primer 10k bien, al ritmo objetivo de 1h14min30sg, pero no se ha podido mantener.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -317,11 +317,11 @@
       "date": "2026-02-22",
       "name": "Urolako Trena Maratoia 21k",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.087849,
+        "lng": -2.319692,
         "street_view": ""
       },
-      "modality": "road",
+      "modality": "mixed",
       "distanceKm": 21.1,
       "elevationGainM": 19,
       "finished": true,
@@ -330,9 +330,9 @@
       "pace": "03:28",
       "avgHr": 165,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 8.9,
+        "precipitationMm": 0,
+        "windSpeedKmh": 9,
         "condition": ""
       },
       "ranking": "19º / 750 - 5º V40M",
@@ -4882,6 +4882,11 @@
       "bib": "",
       "targetTime": "00:32:15",
       "targetPace": "03:23",
+      "location": {
+        "lat": 43.294178,
+        "lng": -2.354105,
+        "street_view": ""
+      },
       "link": "",
       "notes": ""
     },
@@ -4896,6 +4901,11 @@
       "bib": "",
       "targetTime": "00:35:20",
       "targetPace": "03:25",
+      "location": {
+        "lat": 43.013656,
+        "lng": -2.232574,
+        "street_view": ""
+      },
       "link": "",
       "notes": ""
     },
@@ -4910,6 +4920,11 @@
       "bib": "",
       "targetTime": "01:12:00",
       "targetPace": "03:24",
+      "location": {
+        "lat": 43.087595,
+        "lng": -2.320057,
+        "street_view": ""
+      },
       "link": "",
       "notes": "Cuesta abajo del km 2 al 12 con 200m de desnivel negativo"
     },
@@ -4924,6 +4939,11 @@
       "bib": "",
       "targetTime": "01:14:30",
       "targetPace": "03:31",
+      "location": {
+        "lat": 43.175047,
+        "lng": -2.305455,
+        "street_view": ""
+      },
       "link": "",
       "notes": ""
     }
