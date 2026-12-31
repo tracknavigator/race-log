@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-31T09:22:56.443Z",
+  "exportedAt": "2026-12-31T09:47:16.807Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -346,14 +346,14 @@
     {
       "id": "2026-01-25-idiazabal-krosa",
       "date": "2026-01-25",
-      "name": "IDIAZABAL KROSA",
+      "name": "Idiazabal Krosa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.013721,
+        "lng": -2.232521,
         "street_view": ""
       },
       "modality": "road",
-      "distanceKm": 10.27,
+      "distanceKm": 10.3,
       "elevationGainM": 98,
       "finished": true,
       "dnfReason": "",
@@ -361,17 +361,17 @@
       "pace": "03:32",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 6.8,
+        "precipitationMm": 14.1,
+        "windSpeedKmh": 22.9,
         "condition": ""
       },
       "ranking": "",
       "notes": "",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/idiazabal-krosa-303217491",
+        "wikilocEmbedId": "303217491"
       }
     },
     {
@@ -2270,8 +2270,8 @@
       "date": "2017-08-05",
       "name": "Malkar Mendi Kros Lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.202862,
+        "lng": -2.023281,
         "street_view": ""
       },
       "modality": "road",
@@ -2283,26 +2283,26 @@
       "pace": "03:59",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 18.8,
+        "precipitationMm": 7.6,
+        "windSpeedKmh": 14.4,
         "condition": ""
       },
       "ranking": "2º",
       "notes": "Test ritmo alegre. He intentado soltar a Mikel, el que ha ganado, pero estaba más fuerte y me he centrado en asegurar el segundo yendo un poco más tranquilo.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/malkar-mendi-kros-lasterketa-303218884",
+        "wikilocEmbedId": "303218884"
       }
     },
     {
       "id": "2017-06-25-carrera-11-4k",
       "date": "2017-06-25",
-      "name": "Carrera 11,4K",
+      "name": "Amurrio Trail Corta",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.052494,
+        "lng": -3.00077,
         "street_view": ""
       },
       "modality": "trail",
@@ -2314,17 +2314,17 @@
       "pace": "05:02",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 18.7,
+        "precipitationMm": 1.4,
+        "windSpeedKmh": 9.8,
         "condition": ""
       },
       "ranking": "3º",
-      "notes": "Caída incluida sin consecuencias.",
+      "notes": "Caída incluida sin consecuencias. Mal de sensaciones y bajo de forma, me ha pasado factura la humedad y el ser ambicioso salir a ganar,",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera-por-montana/amurrio-trail-corta-2017-303219376",
+        "wikilocEmbedId": "303219376"
       }
     },
     {
@@ -2392,32 +2392,32 @@
     {
       "id": "2017-01-29-idiazabalgo-krosa",
       "date": "2017-01-29",
-      "name": "Idiazabalgo Krosa",
+      "name": "Idiazabal Krosa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.013711,
+        "lng": -2.232531,
         "street_view": ""
       },
       "modality": "road",
       "distanceKm": 10.3,
-      "elevationGainM": 0,
+      "elevationGainM": 80,
       "finished": true,
       "dnfReason": "",
       "time": "00:35:50",
       "pace": "03:28",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 9.7,
+        "precipitationMm": 0.6,
+        "windSpeedKmh": 20.9,
         "condition": ""
       },
       "ranking": "",
-      "notes": "Mal de tripas y sin ritmo.",
+      "notes": "Mal de tripas y sin ritmo. Me he metido mucha presión y no ha salido.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/idiazabal-krosa-303217491",
+        "wikilocEmbedId": "303217491"
       }
     },
     {
@@ -2919,32 +2919,32 @@
     {
       "id": "2016-01-31-carrera-idiazabal",
       "date": "2016-01-31",
-      "name": "Carrera Idiazabal",
+      "name": "Idiazabal Krosa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.013734,
+        "lng": -2.232531,
         "street_view": ""
       },
       "modality": "road",
-      "distanceKm": 10.25,
-      "elevationGainM": 0,
+      "distanceKm": 10.3,
+      "elevationGainM": 80,
       "finished": true,
       "dnfReason": "",
       "time": "00:34:30",
-      "pace": "03:21",
+      "pace": "03:20",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 11.5,
+        "precipitationMm": 1.5,
+        "windSpeedKmh": 11.7,
         "condition": ""
       },
-      "ranking": "4º / 555 / 3º senior",
-      "notes": "",
+      "ranking": "4º / 555 - 3º senior",
+      "notes": "He perdido el podium por no creer en mi, en la última recta me he rendido y me ha ganado David, que está más acostumbrado a luchar en estas posiciones (yo llevo poco en estos puestos y no creo todavía en mi)",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/idiazabal-krosa-303217491",
+        "wikilocEmbedId": "303217491"
       }
     },
     {
@@ -4314,7 +4314,7 @@
     {
       "id": "2011-01-30-idiazabalgo-krosa",
       "date": "2011-01-30",
-      "name": "IdiazabalGO Krosa",
+      "name": "Idiazabal Krosa",
       "location": {
         "lat": null,
         "lng": null,
@@ -4326,7 +4326,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:37:39",
-      "pace": "03:40",
+      "pace": "03:39",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -4909,6 +4909,10 @@
         "lat": 43.013656,
         "lng": -2.232574,
         "street_view": ""
+      },
+      "route": {
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/idiazabal-krosa-303217491",
+        "wikilocEmbedId": "303217491"
       },
       "link": "",
       "notes": ""
