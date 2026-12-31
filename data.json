@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-31T17:11:22.569Z",
+  "exportedAt": "2026-12-31T17:23:23.218Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -87,7 +87,7 @@
       "dnfReason": "",
       "time": "00:35:19",
       "pace": "03:31",
-      "avgHr": null,
+      "avgHr": 160,
       "weather": {
         "tempC": null,
         "precipitationMm": null,
@@ -118,7 +118,7 @@
       "dnfReason": "",
       "time": "00:34:58",
       "pace": "03:28",
-      "avgHr": null,
+      "avgHr": 163,
       "weather": {
         "tempC": 12.1,
         "precipitationMm": 0,
