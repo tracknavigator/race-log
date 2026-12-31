@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-31T16:59:09.218Z",
+  "exportedAt": "2026-12-31T17:08:12.853Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -124,11 +124,18 @@
         "condition": ""
       },
       "ranking": "1º Soraluze / 1º vet +40",
-      "podium": {
-        "type": "category",
-        "position": 1,
-        "label": "Soraluze"
-      },
+      "podiums": [
+        {
+          "type": "category",
+          "position": 1,
+          "label": "Soraluze"
+        },
+        {
+          "type": "category",
+          "position": 1,
+          "label": "V40M"
+        }
+      ],
       "notes": "No estoy fuerte sobre todo mentalmente pero buen día.",
       "link": "",
       "route": {
