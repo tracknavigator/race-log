@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-31T09:47:16.807Z",
+  "exportedAt": "2026-12-31T16:59:09.218Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -26,6 +26,11 @@
         "condition": ""
       },
       "ranking": "1º Veterano A / 9º absoluto",
+      "podium": {
+        "type": "category",
+        "position": 1,
+        "label": "V40M"
+      },
       "notes": "Super buenas sensaciones.",
       "link": "",
       "route": {
@@ -119,6 +124,11 @@
         "condition": ""
       },
       "ranking": "1º Soraluze / 1º vet +40",
+      "podium": {
+        "type": "category",
+        "position": 1,
+        "label": "Soraluze"
+      },
       "notes": "No estoy fuerte sobre todo mentalmente pero buen día.",
       "link": "",
       "route": {
@@ -243,6 +253,11 @@
         "condition": ""
       },
       "ranking": "6º gen / 3º 35-50",
+      "podium": {
+        "type": "category",
+        "position": 3,
+        "label": "Veterano 35-50"
+      },
       "notes": "",
       "link": "",
       "route": {
@@ -304,7 +319,12 @@
         "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "",
+      "ranking": "3º V40M / 10º",
+      "podium": {
+        "type": "category",
+        "position": 3,
+        "label": "V40M"
+      },
       "notes": "Ritmo controlado por Watios, viento.",
       "link": "",
       "route": {
@@ -459,7 +479,12 @@
         "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "",
+      "ranking": "2º Soraluze",
+      "podium": {
+        "type": "category",
+        "position": 2,
+        "label": "Soraluze"
+      },
       "notes": "34.41 tiempo real, parada de medio min.",
       "link": "",
       "route": {
@@ -491,6 +516,11 @@
         "condition": ""
       },
       "ranking": "Top 5 / Máster A 2º",
+      "podium": {
+        "type": "category",
+        "position": 2,
+        "label": "Veterano 35-45"
+      },
       "notes": "Salida demasiado fuerte, levantando el pie.",
       "link": "",
       "route": {
@@ -553,6 +583,10 @@
         "condition": ""
       },
       "ranking": "3º absoluto",
+      "podium": {
+        "type": "overall",
+        "position": 3
+      },
       "notes": "Mentalmente muerto desde la segunda vuelta.",
       "link": "",
       "route": {
@@ -637,7 +671,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:28:01",
-      "pace": "03:29",
+      "pace": "03:28",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -645,7 +679,12 @@
         "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "5º abs / 2º 35-55",
+      "ranking": "5º abs / 2º 35-50",
+      "podium": {
+        "type": "category",
+        "position": 2,
+        "label": "Veterano 35-50"
+      },
       "notes": "Remontando desde fuera del top 10, al final me he quedado sin fuste para pillar a 3 y 4 y he levantado el pie.",
       "link": "",
       "route": {
@@ -708,6 +747,10 @@
         "condition": ""
       },
       "ranking": "1",
+      "podium": {
+        "type": "overall",
+        "position": 1
+      },
       "notes": "Probando una vuelta, quitándome el miedo de los vértigos y muy bien, bastante fácil. Km 6 ya muy relax. Victoria después de la última en octubre del 2019 en Orendain.",
       "link": "",
       "route": {
@@ -955,7 +998,12 @@
         "windSpeedKmh": null,
         "condition": ""
       },
-      "ranking": "",
+      "ranking": "1º Soraluze",
+      "podium": {
+        "type": "category",
+        "position": 1,
+        "label": "Soraluze"
+      },
       "notes": "Muerto desde el km 5.",
       "link": "",
       "route": {
@@ -1111,6 +1159,11 @@
         "condition": ""
       },
       "ranking": "3º máster 35 Euskadi",
+      "podium": {
+        "type": "category",
+        "position": 3,
+        "label": "V35M"
+      },
       "notes": "Se atragantaron las vueltas 9 y 10.",
       "link": "",
       "route": {
