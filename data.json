@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-31T17:23:23.218Z",
+  "exportedAt": "2027-01-02T16:49:19.311Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -76,8 +76,8 @@
       "date": "2026-11-21",
       "name": "Azkoitia Herri Lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.177583,
+        "lng": -2.312273,
         "street_view": ""
       },
       "modality": "road",
@@ -89,13 +89,13 @@
       "pace": "03:31",
       "avgHr": 160,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 12.7,
+        "precipitationMm": 7,
+        "windSpeedKmh": 25,
         "condition": ""
       },
       "ranking": "",
-      "notes": "Mucho que día, primer 5k intentando darle la vuelta y luego levantar el pie.",
+      "notes": "Día malo, muy malo. En el primer km me doy cuenta que no me va el cuerpo y debido a ello, primer 5k intentando darle la vuelta mientras ayudo a otro corredor para sub 34:30 y luego levantar el pie.",
       "link": "",
       "route": {
         "wikilocUrl": "",
@@ -212,8 +212,8 @@
       "date": "2026-07-25",
       "name": "Villabona Santiago Lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.189509,
+        "lng": -2.051799,
         "street_view": ""
       },
       "modality": "road",
@@ -225,17 +225,17 @@
       "pace": "03:33",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 20.2,
+        "precipitationMm": 23.6,
+        "windSpeedKmh": 26.2,
         "condition": ""
       },
       "ranking": "",
       "notes": "1 min peor que el año pasado, entrenamiento de calidad.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/santiagoko-krosa-275867231",
+        "wikilocEmbedId": "275867231"
       }
     },
     {
@@ -443,8 +443,8 @@
       "date": "2025-11-22",
       "name": "Azkoitia Herri Lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.177563,
+        "lng": -2.312295,
         "street_view": ""
       },
       "modality": "road",
@@ -456,17 +456,17 @@
       "pace": "03:44",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 5.5,
+        "precipitationMm": 1.2,
+        "windSpeedKmh": 17.2,
         "condition": ""
       },
       "ranking": "",
       "notes": "Tiempo real 37.25, primeros 4.7kms a 3.22. La restante ayudando a Jokin para hacer su MMP",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/azkoitia-herri-lasterketa-10k-303598241",
+        "wikilocEmbedId": "303598241"
       }
     },
     {
@@ -649,8 +649,8 @@
       "date": "2025-07-25",
       "name": "Villabona",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.189501,
+        "lng": -2.051697,
         "street_view": ""
       },
       "modality": "road",
@@ -660,19 +660,19 @@
       "dnfReason": "",
       "time": "00:25:54",
       "pace": "03:20",
-      "avgHr": null,
+      "avgHr": 167,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 18.8,
+        "precipitationMm": 3.4,
+        "windSpeedKmh": 18.4,
         "condition": ""
       },
       "ranking": "",
-      "notes": "Ritmos exigentes, se hizo bola al final.",
+      "notes": "Ritmos exigentes, se hizo bola al final pero un gran resultado en ritmo",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/santiagoko-krosa-275867231",
+        "wikilocEmbedId": "275867231"
       }
     },
     {
@@ -680,8 +680,8 @@
       "date": "2025-07-13",
       "name": "Zornotza herri lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.218949,
+        "lng": -2.734314,
         "street_view": ""
       },
       "modality": "road",
@@ -691,11 +691,11 @@
       "dnfReason": "",
       "time": "00:28:01",
       "pace": "03:28",
-      "avgHr": null,
+      "avgHr": 165,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 20.5,
+        "precipitationMm": 0.6,
+        "windSpeedKmh": 13.1,
         "condition": ""
       },
       "ranking": "5º abs / 2º 35-50",
@@ -709,8 +709,8 @@
       "notes": "Remontando desde fuera del top 10, al final me he quedado sin fuste para pillar a 3 y 4 y he levantado el pie.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/zornotza-jai-herri-lasterketa-2026-303597658",
+        "wikilocEmbedId": "303597658"
       }
     },
     {
@@ -972,8 +972,8 @@
       "date": "2024-11-23",
       "name": "Azkoitia Herri Lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.177543,
+        "lng": -2.312327,
         "street_view": ""
       },
       "modality": "road",
@@ -985,17 +985,24 @@
       "pace": "03:26",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 11.4,
+        "precipitationMm": 0,
+        "windSpeedKmh": 27.5,
         "condition": ""
       },
       "ranking": "3º veterano",
-      "notes": "7º hasta el km 7 y medio, luego petada.",
+      "podium": [
+        {
+          "type": "category",
+          "position": 3,
+          "label": "Veterano +35"
+        }
+      ],
+      "notes": "7º y primer veterano hasta el km 7 y medio, luego petada.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/azkoitia-herri-lasterketa-10k-303598241",
+        "wikilocEmbedId": "303598241"
       }
     },
     {
@@ -1358,8 +1365,8 @@
       "date": "2023-11-25",
       "name": "Azkoitia Herri Lasterketa",
       "location": {
-        "lat": null,
-        "lng": null,
+        "lat": 43.177563,
+        "lng": -2.312284,
         "street_view": ""
       },
       "modality": "road",
@@ -1371,17 +1378,17 @@
       "pace": "03:25",
       "avgHr": null,
       "weather": {
-        "tempC": null,
-        "precipitationMm": null,
-        "windSpeedKmh": null,
+        "tempC": 10.3,
+        "precipitationMm": 1.2,
+        "windSpeedKmh": 8.9,
         "condition": ""
       },
       "ranking": "",
       "notes": "Hasta el 4 justo, luego mejorando.",
       "link": "",
       "route": {
-        "wikilocUrl": "",
-        "wikilocEmbedId": ""
+        "wikilocUrl": "https://es.wikiloc.com/rutas-carrera/azkoitia-herri-lasterketa-10k-303598241",
+        "wikilocEmbedId": "303598241"
       }
     },
     {
