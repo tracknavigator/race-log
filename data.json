@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2027-01-02T17:07:24.793Z",
+  "exportedAt": "2027-01-02T17:14:55.736Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -2522,7 +2522,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:39:25",
-      "pace": "04:22",
+      "pace": "04:23",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -2531,6 +2531,12 @@
         "condition": ""
       },
       "ranking": "2º",
+      "podium": [
+        {
+          "type": "overall",
+          "position": 2
+        }
+      ],
       "notes": "BKT Trail Short Winner.",
       "link": "",
       "route": {
@@ -2593,6 +2599,12 @@
         "condition": ""
       },
       "ranking": "",
+      "podium": [
+        {
+          "type": "overall",
+          "position": 2
+        }
+      ],
       "notes": "Sin arriesgar.",
       "link": "",
       "route": {
@@ -2677,7 +2689,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:43:33",
-      "pace": "04:04",
+      "pace": "04:05",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -2686,6 +2698,12 @@
         "condition": ""
       },
       "ranking": "",
+      "podium": [
+        {
+          "type": "overall",
+          "position": 2
+        }
+      ],
       "notes": "Buenas piernas pero estómago obligó a bajar ritmo.",
       "link": "",
       "route": {
@@ -2708,7 +2726,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:45:55",
-      "pace": "04:12",
+      "pace": "04:13",
       "avgHr": null,
       "weather": {
         "tempC": null,
@@ -2717,6 +2735,12 @@
         "condition": ""
       },
       "ranking": "",
+      "podium": [
+        {
+          "type": "overall",
+          "position": 2
+        }
+      ],
       "notes": "Sensaciones malísimas.",
       "link": "",
       "route": {
@@ -5095,6 +5119,25 @@
         "2016-08-14-carrera-trail-9-2k"
       ],
       "notes": "Bajé del record de 35:10 a 34:01 e hice que los que hicimos podium bajasen el anterior record por salir muy fuerte. Saqué al segundo 49 segundos y al tercero 59sg"
+    },
+    {
+      "id": "pal-2016-bkt-trail-short-champion-10k-4523",
+      "year": 2016,
+      "title": "BKT Trail Short Champion 10k",
+      "type": "championship",
+      "position": 1,
+      "category": "",
+      "raceIds": [
+        "2016-12-18-bkt-etapa-8",
+        "2016-11-13-bkt-7-zamudio",
+        "2016-10-16-bkt-6",
+        "2016-09-18-bkt-arboleda-5a-etapa",
+        "2016-06-19-bkt-bilbao-4a-etapa",
+        "2016-05-15-bkt-3-morga",
+        "2016-04-17-bkt-2",
+        "2016-03-20-bkt-1-arrieta"
+      ],
+      "notes": "Primera carrera fui el último por un desvío incorrecto por parte de la organización y hasta las 7ª carrera fui por detrás remontando y la última carrera la pude correr con la camiseta de lider."
     }
   ]
 }
