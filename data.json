@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2027-01-02T16:49:19.311Z",
+  "exportedAt": "2027-01-02T17:07:24.793Z",
   "races": [
     {
       "id": "2026-12-27-santxibiri",
@@ -2727,7 +2727,7 @@
     {
       "id": "2016-08-14-carrera-trail-9-2k",
       "date": "2016-08-14",
-      "name": "Carrera Trail",
+      "name": "Jabali Trail Corto",
       "location": {
         "lat": 43.083595,
         "lng": -3.314749,
@@ -2739,7 +2739,7 @@
       "finished": true,
       "dnfReason": "",
       "time": "00:34:01",
-      "pace": "03:34",
+      "pace": "03:35",
       "avgHr": null,
       "weather": {
         "tempC": 24.7,
@@ -2748,6 +2748,12 @@
         "condition": ""
       },
       "ranking": "1º",
+      "podium": [
+        {
+          "type": "overall",
+          "position": 1
+        }
+      ],
       "notes": "A muerte. Record de la Jabali Trail corta, un sueño que he podido cumplir!!",
       "link": "",
       "route": {
@@ -5063,6 +5069,32 @@
       "date": "2016-11-26",
       "sourceRace": "Azkoitiko Herri Lasterketa 4º",
       "notes": ""
+    }
+  ],
+  "palmares": [
+    {
+      "id": "pal-2016-tmt-nocturna-4630",
+      "year": 2016,
+      "title": "TMT Nocturna",
+      "type": "record",
+      "position": 1,
+      "category": "Absoluto",
+      "raceIds": [
+        "2016-04-01-tmt-nocturna"
+      ],
+      "notes": "Record de la prueba con 1:12:47 bajando del 1:20:00 en un recorrido nocturno en los monegros con 20kms y 400m+"
+    },
+    {
+      "id": "pal-2016-jabali-trail-corto-1474",
+      "year": 2016,
+      "title": "Jabali Trail Corto",
+      "type": "record",
+      "position": 1,
+      "category": "",
+      "raceIds": [
+        "2016-08-14-carrera-trail-9-2k"
+      ],
+      "notes": "Bajé del record de 35:10 a 34:01 e hice que los que hicimos podium bajasen el anterior record por salir muy fuerte. Saqué al segundo 49 segundos y al tercero 59sg"
     }
   ]
 }
